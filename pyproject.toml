@@ -1,0 +1,26 @@
+[project]
+name = "airguard-kelas-aiot"
+version = "0.1.0"
+description = "Asisten Kualitas Udara Ruang Kelas berbasis Gabungan RAG dan MCP"
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "chromadb>=1.5.9",
+    "fastmcp>=4.2.2",
+    "openai>=3.57.0",
+    "python-dotenv>=1.2.4",
+    "sentence-transformers>=5.0.0",
+    "streamlit>=1.67.0",
+    "torch>=2.8.0",
+    "torchvision>=0.29.2",
+]
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cpu", marker = "sys_platform == 'win32' or sys_platform == 'linux'" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Rahasia lokal & artefak proyek AirGuard
+.env
+chroma_db/
+data/air_quality.db
+.DS_Store
